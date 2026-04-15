@@ -1,0 +1,6 @@
+from .ai_service import get_gemini_client
+from .schedule_generator import generate_schedule
+from .productivity_analytics import compute_productivity_metrics
+from .recommendation_engine import generate_recommendations
+from .calendar_sync import sync_to_google_calendar
+from .document_processing import process_document_with_gemini
